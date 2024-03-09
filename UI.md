@@ -2,7 +2,6 @@
 * Game workflow:
      * Intro
      * Main Menu
-     * Exit/quit
      * Death screen
     
 * HUD analysis
@@ -45,6 +44,16 @@ When you manage to beat the game, at the end a screen appears with a small text 
 
 ![image](https://github.com/Pepito0000/Vampire-Killer/assets/160219384/af747855-1533-46f6-8666-930f2e745df3)
 
+***
+### HUD analysis
+
+![image](https://github.com/Pepito0000/Vampire-Killer/assets/160219384/8010fe24-8cb3-4a82-b347-c8316ac2e17b)
+
+![image](https://github.com/Pepito0000/Vampire-Killer/assets/160219384/94256a9e-85d7-415d-9d4d-a451d2c7e5e4)
+
+![image](https://github.com/Pepito0000/Vampire-Killer/assets/160219384/e2e68e75-8c4c-48e4-9a43-75de5da7e477)
+
 
 ***
-### Exit/quit
+
+### Sprite sheet
