@@ -16,12 +16,14 @@
 # Game workflow
 ## Main menu
 ###  Start and Main Menu
-When the player enters the game, the first screen they can see is the following. This one shows the big title of the game, Vampire Killer, then the name of the Konami company and the year:
+When the player enters the game, the first screen they can see is the logo of MSX, the model of the machine in which the game is being played:
+
+![](https://retrowiki.es/download/file.php?id=20004789&sid=d69f077041578e3b1487e1dfec42e84d)
+
+Just after this image, the main menu shows up:
 
 ![](https://tcrf.net/images/1/14/Msx2_vampire_killer_title_screen.PNG)
 
-Just after pressing space the main menu appears:
-
-![](https://tcrf.net/images/3/33/Msx2_vampire_killer_cheat_menu.PNG)
+And you can start playing the videogame.
 
 ### High scores
