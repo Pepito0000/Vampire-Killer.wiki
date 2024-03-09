@@ -52,3 +52,36 @@ Some very similar games and from the same franchise as Vampire Killers are those
 
 # Technical profile
 
+* CPU: The platform typically featured an 8-bit Zilog Z80 CPU running at speeds around 3.58 MHz.
+
+![](https://static.wikia.nocookie.net/videojuego/images/1/19/Zilog_Z80.jpg/revision/latest/scale-to-width-down/230?cb=20071026033645)
+
+* GPU: The platform utilized a variety of video display processors, but most commonly featured the Yamaha V9938 or V9958, which offered graphical capabilities comparable to other systems of its time.
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/V9938c_01.jpg/300px-V9938c_01.jpg)
+
+* Memory: Computers typically had between 64 KB and 512 KB of RAM, along with additional VRAM dedicated to graphics processing.
+
+* Resolution: The original resolution for games on the platform was likely 256x192 pixels, which was standard for many games.
+
+* Frame Rate: The frame rate would have been limited by the hardware capabilities and game optimization of that era. While precise frame rate information is not available, it likely ran at a consistent frame rate, likely around 30 frames per second or lower, typical for games of that era.
+
+* Graphics: The platform supported up to 256 simultaneous colors on-screen out of a palette of 512 colors, allowing for detailed and colorful graphics. However, the game likely utilized a more limited color palette to maintain performance and optimize memory usage.
+
+* Sound: The platform featured a built-in PSG (Programmable Sound Generator) chip capable of producing simple but effective audio. The game would have utilized this chip for in-game music and sound effects, providing players with an immersive auditory experience.
+
+* Storage: Games for the platform were typically distributed on cassette tapes or cartridges. Given the limitations of storage media at the time, the game would have had to fit within the constraints of the available storage capacity, likely resulting in compressed audio and limited save functionality.
+
+* Input: The platform supported various input devices, including keyboards and joysticks. The game would have been playable using these input methods, allowing players to control the protagonist's movements and actions as they navigated through the game world.
+
+* Color: The platform supported a maximum of 256 colors on-screen out of a palette of 512 colors. However, due to memory and performance limitations, the game likely used a more restricted color palette for its graphics, possibly with fewer simultaneous colors displayed at once.
+
+* Power: The platform was powered by an 8-bit Zilog Z80 CPU running at speeds around 3.58 MHz. While not as powerful as contemporary gaming systems, it provided sufficient processing power for games of its time.
+
+* Maximum Sprites Simultaneously on Screen: The platform had hardware support for sprite-based graphics, allowing for the simultaneous display of multiple sprites on the screen. However, the exact number of sprites that could be displayed simultaneously would have depended on various factors such as sprite size, complexity, and other graphical elements on the screen.
+
+* Sprites Size: The platform supported sprites of varying sizes, typically ranging from 8x8 pixels to 16x16 pixels. The game likely utilized sprites of different sizes for character animations, enemies, and other objects within the game world.
+
+* Dimensions: The original resolution was likely 256x192 pixels, which was standard for many games on the platform. This resolution provided a sufficient level of detail for character sprites, environments, and other graphical elements while maintaining smooth performance.
+
+* Hardware: The platform featured a variety of hardware components, including the CPU (Zilog Z80), GPU (Yamaha V9938 or V9958), and sound hardware (Programmable Sound Generator). These components worked together to provide the necessary processing power and graphical capabilities for games to run smoothly on the platform.
