@@ -12,7 +12,6 @@ This section obtains a general analysis of the video game, covering sections suc
 
 5.History of the game
 
-6.External Links
 
 
 ***
@@ -85,3 +84,7 @@ Some very similar games and from the same franchise as Vampire Killers are those
 * Dimensions: The original resolution was likely 256x192 pixels, which was standard for many games on the platform. This resolution provided a sufficient level of detail for character sprites, environments, and other graphical elements while maintaining smooth performance.
 
 * Hardware: The platform featured a variety of hardware components, including the CPU (Zilog Z80), GPU (Yamaha V9938 or V9958), and sound hardware (Programmable Sound Generator). These components worked together to provide the necessary processing power and graphical capabilities for games to run smoothly on the platform.
+
+***
+
+# History of the game
