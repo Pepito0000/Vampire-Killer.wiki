@@ -1,5 +1,5 @@
 # Page content
-* Workflow of menus:
+* Game workflow:
      * Title Screen/Intro
      * Main Menu
         * Start game
@@ -10,3 +10,8 @@
 
 * HUD analysis
 * Sprite sheet
+
+***
+
+# Game workflow
+
