@@ -2,7 +2,7 @@
 
 This section obtains a general analysis of the video game, covering sections such as the genre, similar games, market positioning, the technical profile and a little of the history of the video game:
 
-1.[https://github.com/Pepito0000/Vampire-Killer/wiki/General-analysis#genre](Genre)
+1. 
 
 2.Similar games
 
