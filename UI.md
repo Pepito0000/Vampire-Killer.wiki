@@ -3,7 +3,6 @@
      * Title Screen/Intro
      * Main Menu
         * Start and Main Menu
-        * High scores
         * Options/settings
         * Credits
         * Exit/quit
