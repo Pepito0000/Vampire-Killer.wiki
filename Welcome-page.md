@@ -19,7 +19,7 @@ Ana Alcaraz Martínez:
 ***
 
 ## Index:
-* General analysis
+* [General analysis](https://github.com/Pepito0000/Vampire-Killer/wiki/General-analysis)
 * Design
 * UI
 * Audio
