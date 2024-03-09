@@ -5,3 +5,7 @@
 3.[Design](https://github.com/Pepito0000/Vampire-Killer/wiki/Design)
 
 4.[UI](https://github.com/Pepito0000/Vampire-Killer/wiki/UI)
+
+5.[Audio](https://github.com/Pepito0000/Vampire-Killer/wiki/Audio)
+
+6.
