@@ -1,32 +1,50 @@
 # Page content
 * Game workflow:
-     * Title Screen/Intro
+     * Intro
      * Main Menu
      * Exit/quit
-
+     * Death screen
+    
 * HUD analysis
 * Sprite sheet
 
 ***
 
 # Game workflow
-## Title screen/intro
+## Intro
 When the player enters the game, the first screen they can see is the logo of MSX, the model of the machine in which the game is being played:
 
-![](https://retrowiki.es/download/file.php?id=20004789&sid=d69f077041578e3b1487e1dfec42e84d)
+![image](https://github.com/Pepito0000/Vampire-Killer/assets/160219384/a67e4731-9fdb-4b44-924b-506f645a065b)
 
-Just after this image, the main menu shows up:
-
-![](https://tcrf.net/images/1/14/Msx2_vampire_killer_title_screen.PNG)
-
-And you can start playing the videogame.
+![image](https://github.com/Pepito0000/Vampire-Killer/assets/160219384/ed6a04e8-9a1b-49f9-a97f-8920764848db)
 
 ## Main menu
-### 
+
+After the screen where the name of the model of the machine on which the video game is being played appears, the main menu appears. Where we can see that the name of the video game appears mainly, the name of the company that develops it and a small text that invites you to click on the space to play.
+
+![image](https://github.com/Pepito0000/Vampire-Killer/assets/160219384/353b88bf-f907-4e84-a1d3-0a6f24605331)
+
+Automatically after hitting the space, you start the game in this scene:
+
+![image](https://github.com/Pepito0000/Vampire-Killer/assets/160219384/aa4e36cd-56a1-4572-b142-985d719e493d)
+
+
+***
+## Death screen
+
+If you die, this screen appears where "game over" appears in large. After this screen, the game restarts.
+
+![image](https://github.com/Pepito0000/Vampire-Killer/assets/160219384/75578004-a5de-4ead-b5a8-420434670d8d)
 
 ***
 
-### Credits
+### Credits and final screen
+When you manage to beat the game, at the end a screen appears with a small text and then the credits:
+
+![image](https://github.com/Pepito0000/Vampire-Killer/assets/160219384/bfd57ba2-badd-4151-a434-d1b61750e5da)
+
+![image](https://github.com/Pepito0000/Vampire-Killer/assets/160219384/af747855-1533-46f6-8666-930f2e745df3)
+
 
 ***
 ### Exit/quit
