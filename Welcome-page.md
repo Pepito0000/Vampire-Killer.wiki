@@ -2,7 +2,9 @@
 
 ## Vampire Killer
 
+"Vampire Killer" is a classic action-adventure platformer developed by Konami for the MSX2 computer system in 1987. Set in a dark and foreboding Transylvanian castle, players control the vampire hunter Simon Belmont as he navigates treacherous corridors, battles hordes of monsters, and confronts iconic bosses. Armed with the legendary whip known as the Vampire Killer, players must explore the castle's interconnected rooms, solve puzzles, and uncover hidden secrets to ultimately vanquish the lord of darkness and save the land from eternal night. 
 
+![](https://i0.wp.com/www.msxblog.es/wp-content/uploads/2010/11/vampirekiller_5.jpg) ![](https://i0.wp.com/www.msxblog.es/wp-content/uploads/2010/11/vampirekiller_2.jpg)
 ***
 
 ## Team members:
@@ -13,7 +15,7 @@ Diego del Águila Flores:
 Ana Alcaraz Martínez: 
 * (rol)
 * Pepito0000
-
+(team foto)
 ***
 
 ## Index:
