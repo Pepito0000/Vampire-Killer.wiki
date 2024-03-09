@@ -23,6 +23,6 @@ Ana Alcaraz Martínez:
 * [Design](https://github.com/Pepito0000/Vampire-Killer/wiki/Design)
 * [UI](https://github.com/Pepito0000/Vampire-Killer/wiki/UI)
 * [Audio](https://github.com/Pepito0000/Vampire-Killer/wiki/Audio)
-* Art
+* [Art](https://github.com/Pepito0000/Vampire-Killer/wiki/Art)
 
 
