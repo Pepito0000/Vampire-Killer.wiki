@@ -6,11 +6,13 @@ This section obtains a general analysis of the video game, covering sections suc
 
 2.Similar games
 
-3.Technical Profile
+3.Market positioning
 
-4.History of the game
+4.Technical Profile
 
-5.External Links
+5.History of the game
+
+6.External Links
 
 
 ***
@@ -34,3 +36,6 @@ Similar games to "Vampire Killer" include other titles in the Castlevania series
 
 ![](https://wizarddojo.files.wordpress.com/2015/11/gba-aria.png)
 
+***
+
+# Market positioning
