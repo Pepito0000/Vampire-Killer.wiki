@@ -3,6 +3,7 @@
      * Intro
      * Main Menu
      * Death screen
+     * Pause game
     
 * HUD analysis
 * Sprite sheet
@@ -34,6 +35,11 @@ Automatically after hitting the space, you start the game in this scene:
 
 
 ***
+## Pause game
+![image](https://github.com/Pepito0000/Vampire-Killer/assets/160219384/9c74fcc8-aa1d-4e16-b073-341f60e038a2)
+
+***
+
 ## Death screen
 
 If you die, this screen appears where "game over" appears in large. After this screen, the game restarts.
