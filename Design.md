@@ -27,5 +27,5 @@ As soon as Dracula returned to existence, his imposing demonic castle rose from 
 | Crouch down | Down arrow ↓ |
 | Attack | Space |
 | Go upstairs (lateral) | Left/right + up arrow |
-|
+| Go downstairs (lateral) | Left/right + down arrow |
     
