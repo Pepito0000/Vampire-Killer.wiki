@@ -51,7 +51,7 @@ As soon as Dracula returned to existence, his imposing demonic castle rose from 
 
  **Boss:** The Mummy, a formidable adversary, presents a more challenging battle than previous encounters.
 
- **Level 5:**
+* **Level 5:**
 
  **Difficulty:** Raises intensity to very high levels, introducing complicated platform sections and formidable enemies.
 
