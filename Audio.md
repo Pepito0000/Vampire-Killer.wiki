@@ -11,6 +11,9 @@ Grabación directa del juego: Con el objetivo de capturar la esencia del juego, 
 
 La página utilizada para convertir los sonidos a formatos WAV y OGG son las siguientes:
 
+[Mp3 --> Ogg](https://www.veed.io/es-ES/convertir/mp3-a-ogg?utm_id=20970473734&utm_term=&utm_campaign=x_T2_T3-ES-Pmax-New_Customers&utm_source=google&utm_medium=cpc&utm_content=_&hsa_acc=2332311570&hsa_cam=20970473734&hsa_grp=&hsa_ad=&hsa_src=x&hsa_tgt=&hsa_kw=&hsa_mt=&hsa_net=adwords&hsa_ver=3&gad_source=1&gclid=CjwKCAiA0bWvBhBjEiwAtEsoWybW_eOLj1taWfT--BYsT62O4vOv3BBADje20BAShd63lsGRczK-vxoCwo8QAvD_BwE)
+
+[Mp3 --> Wav](https://www.veed.io/es-ES/convertir/mp3-a-ogg?utm_id=20970473734&utm_term=&utm_campaign=x_T2_T3-ES-Pmax-New_Customers&utm_source=google&utm_medium=cpc&utm_content=_&hsa_acc=2332311570&hsa_cam=20970473734&hsa_grp=&hsa_ad=&hsa_src=x&hsa_tgt=&hsa_kw=&hsa_mt=&hsa_net=adwords&hsa_ver=3&gad_source=1&gclid=CjwKCAiA0bWvBhBjEiwAtEsoWybW_eOLj1taWfT--BYsT62O4vOv3BBADje20BAShd63lsGRczK-vxoCwo8QAvD_BwE)
 ***
 ## Music
 
