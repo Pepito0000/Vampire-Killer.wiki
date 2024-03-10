@@ -46,6 +46,7 @@ Upon entering the castle at level 1, the protagonist is tasked with locating key
 
 ### Level 2
 
+In level 2, the gameplay mirrors that of level 1, with lampposts scattered across the map and imposing decorative columns. However, a new element is introduced where traders emerge in various locations, offering players the opportunity to purchase items for both personal enhancements and weapon upgrades. Additionally, a fresh group of adversaries, known as "fishmen," joins the fray, alongside the familiar enemies like bats from level 1.
 ![image](https://github.com/Pepito0000/Vampire-Killer/assets/160219384/f9a776fe-ad49-40f0-880d-0aed5882e93c)
 
 ### Level 3
