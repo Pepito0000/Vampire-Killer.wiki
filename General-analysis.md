@@ -88,3 +88,12 @@ Some very similar games and from the same franchise as Vampire Killers are those
 ***
 
 # History of the game
+"Vampire Killer," developed by Konami, made its debut in 1986 on the MSX2 platform in Japan. A year later, in 1987, it saw a release in Europe. The game marked the beginning of the iconic Castlevania series, known for its action-adventure gameplay and gothic horror themes.
+
+![image](https://github.com/Pepito0000/Vampire-Killer/assets/160219384/1293cadc-5339-4f51-858b-88350d2dc898)
+
+Originally released for the MSX2 platform, "Vampire Killer" later found its way to other systems. In 1987, it was ported to the Famicom Disk System in Japan under the title "Akumajou Dracula" ("Demon Castle Dracula"). The following year, in 1988, it was released for the Nintendo Entertainment System (NES) in North America and Europe as "Castlevania."
+
+The success of "Vampire Killer" led to numerous sequels and spin-offs across various platforms, including the Game Boy, Super Nintendo Entertainment System (SNES), PlayStation, and more. The series has become a staple in the gaming industry, renowned for its challenging gameplay, memorable characters, and haunting music.
+
+In addition to its original release on the MSX2 platform, "Vampire Killer" has been included in various compilations and re-releases over the years. These include collections like the "Castlevania Anniversary Collection" for modern consoles, allowing fans old and new to experience the origins of this legendary franchise.
