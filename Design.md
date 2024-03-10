@@ -78,11 +78,25 @@ As soon as Dracula returned to existence, his imposing demonic castle rose from 
 
 The gameplay of "Vampire Killer" for MSX in 1986 revolves around the experience of exploring the castle, defeating enemies and bosses, collecting items, and progressing through levels.
 
-     * Player
-     * Objects
-        * player characters
-        * non-player characters
-        * room objects
+     * Player:
+       Attack: Using the whip and secondary weapons to defeat enemies.
+       Jump: To overcome obstacles and avoid enemy attacks.
+       Select Secondary Weapons: Switching between different weapons based on the situation.
+       Interact with Objects: Opening doors, collecting items, and using platforms.
+
+
+     * Objects:
+        * player characters (Simon Belmont):
+          Whip: Simon Belmont's primary weapon for attacking enemies.
+          Secondary Weapons: These may include items like axes, boomerang crosses, holy water, and others, each with specific abilities.
+          Health Items: Possible first aid kits or food items that restore the player's health.
+
+        * non-player characters (Enemies):
+          Bats, Zombies, Werewolves, etc.: Enemies that must be defeated to progress.
+          Bosses: More powerful enemies that mark the end of each level.
+
+        * room objects:
+          
         * scoring/health objects
         * controller objects
 
