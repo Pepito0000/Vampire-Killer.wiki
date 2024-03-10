@@ -23,53 +23,52 @@ As soon as Dracula returned to existence, his imposing demonic castle rose from 
 
 * **Level 1:**
 
- **Difficulty:** At a moderate level, this segment serves as an initiation to the game, introducing basic enemies.
-
- **Items/Power-ups:** Improved whips and boomerang crosses are presented to strengthen the player.
-
- **Enemies:** Bats and zombies are encountered in this initial level.
-
- **Boss:** The Great Bat leads this level, showcasing basic flight patterns and attacks.
+Difficulty: Moderate. Serves as an introduction with basic enemies.
+Items/Power-ups: Improved whips, boomerang crosses.
+Enemies: Bats, zombies.
+Boss: Large Bat. Basic flight patterns and attacks.
 
 * **Level 2:**
 
- **Difficulty:** Complexity rises to moderate to high, with more intricate design and an increased number of enemies.
-
- **Items/Power-ups:** Elements like holy water and hearts for secondary weapons are introduced.
-
- **Enemies:** Werewolves and skeleton bone throwers intensify the threat.
-
- **Boss:** Frankenstein takes on the role of the boss, with enhanced resilience and more advanced combat skills.
+Difficulty: Moderate to high. Complexity increases with more enemies.
+Items/Power-ups: Holy water, hearts for secondary weapons.
+Enemies: Werewolves, skeleton bone throwers.
+Boss: Frankenstein. Increased resistance and combat abilities.
 
 * **Level 3:**
 
- **Difficulty:** Reaches a high level, featuring more complicated platform sections and deadlier enemies.
-
- **Items/Power-ups:** The addition of a stopwatch and whip upgrades provides strategic tools.
-
- **Enemies:** Deadly bats and sea creatures add challenges to this level.
-
- **Boss:** Medusa leads this level, merging platform elements with projectile attacks.
+Difficulty: High. Introduces complex platform sections and deadly enemies.
+Items/Power-ups: Stopwatch, whip upgrades.
+Enemies: Deadly bats, sea creatures.
+Boss: Medusa. Platform-based combat with projectile attacks.
 
 * **Level 4:**
 
- **Difficulty:** Reaches a high level, offering challenging platforms and even deadlier enemies.
-
- **Items/Power-ups:** Olives for health recovery and crosses are introduced.
-
- **Enemies:** Witches and ghosts intensify the threat.
-
- **Boss:** The Mummy, a formidable adversary, presents a more challenging battle than previous encounters.
+Difficulty: High. Challenging platforms and deadlier enemies.
+Items/Power-ups: Olives for health, crosses.
+Enemies: Witches, ghosts.
+Boss: The Mummy. More challenging combat than previous levels.
 
 * **Level 5:**
 
- **Difficulty:** Raises intensity to very high levels, introducing complicated platform sections and formidable enemies.
+Difficulty: Very high. Complicated platforms and formidable enemies.
+Items/Power-ups: Stopwatch, whip upgrades.
+Enemies: Flying skeletons, advanced sea creatures.
+Boss: Dracula. An epic showdown in the heart of the castle.
 
- **Items/Power-ups:** Stopwatch and whip upgrades offer vital tools.
+* **Level 6:**
 
- **Enemies:** Flying skeletons and advanced sea creatures add complexity to the challenge.
+Difficulty: Extremely high. Incorporates intricate challenges and powerful adversaries.
+Items/Power-ups: Crucifixes, enhanced whip capabilities.
+Enemies: Demonic entities, advanced undead.
+Boss: Death. A formidable adversary requiring strategic combat.
 
- **Boss:** Dracula emerges as the final adversary, starring in an epic showdown in the heart of the castle.
+* **Level 7:**
+
+Difficulty: Ultimate challenge. Culmination of difficulty and intensity.
+Items/Power-ups: Final enhancements, scarce health resources.
+Enemies: Elite minions, supernatural creatures.
+Boss: Count Dracula (Final Form). The ultimate confrontation with the lord of vampires.
 
 * **Collision Design:**
 
