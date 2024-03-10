@@ -14,36 +14,51 @@ As soon as Dracula returned to existence, his imposing demonic castle rose from 
 **Level 1:**
 
 **Difficulty:** At a moderate level, this segment serves as an initiation to the game, introducing basic enemies.
+
 **Items/Power-ups:** Improved whips and boomerang crosses are presented to strengthen the player.
+
 **Enemies:** Bats and zombies are encountered in this initial level.
+
 **Boss:** The Great Bat leads this level, showcasing basic flight patterns and attacks.
 
 **Level 2:**
 
 **Difficulty:** Complexity rises to moderate to high, with more intricate design and an increased number of enemies.
+
 **Items/Power-ups:** Elements like holy water and hearts for secondary weapons are introduced.
+
 **Enemies:** Werewolves and skeleton bone throwers intensify the threat.
+
 **Boss:** Frankenstein takes on the role of the boss, with enhanced resilience and more advanced combat skills.
 
 **Level 3:**
 
 **Difficulty:** Reaches a high level, featuring more complicated platform sections and deadlier enemies.
+
 **Items/Power-ups:** The addition of a stopwatch and whip upgrades provides strategic tools.
+
 **Enemies:** Deadly bats and sea creatures add challenges to this level.
+
 **Boss:** Medusa leads this level, merging platform elements with projectile attacks.
 
 **Level 4:**
 
 **Difficulty:** Reaches a high level, offering challenging platforms and even deadlier enemies.
+
 **Items/Power-ups:** Olives for health recovery and crosses are introduced.
+
 **Enemies:** Witches and ghosts intensify the threat.
+
 **Boss:** The Mummy, a formidable adversary, presents a more challenging battle than previous encounters.
 
 **Level 5:**
 
 **Difficulty:** Raises intensity to very high levels, introducing complicated platform sections and formidable enemies.
+
 **Items/Power-ups:** Stopwatch and whip upgrades offer vital tools.
+
 **Enemies:** Flying skeletons and advanced sea creatures add complexity to the challenge.
+
 **Boss:** Dracula emerges as the final adversary, starring in an epic showdown in the heart of the castle.
 
 **Collision Design:**
