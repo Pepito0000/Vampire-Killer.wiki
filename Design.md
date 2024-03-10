@@ -28,4 +28,12 @@ As soon as Dracula returned to existence, his imposing demonic castle rose from 
 | Attack | Space |
 | Go upstairs (lateral) | Left/right + up arrow |
 | Go downstairs (lateral) | Left/right + down arrow |
+
+
+|Specific controls| 
+|----------------|---------------|
+| Pause | F1 |
+| Map indicator (Item Map required) | F2 |
+| Flying holy water left | Left arrow while jumping |
+| Flying holy water right | Right arrow while jumping |
     
