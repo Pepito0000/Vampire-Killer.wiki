@@ -11,6 +11,8 @@
 
 Mood analysis and concept art are integral aspects of game development for "Vampire Killer," contributing to the game's immersive experience and visual identity. Mood analysis involves evaluating the emotional tone and atmosphere that the game seeks to evoke, focusing on elements such as setting, narrative themes, and sound design to create a cohesive mood aligned with the gothic and supernatural themes of the game. Meanwhile, concept art serves as the initial visual representation of ideas and designs, allowing artists to explore different artistic directions and establish the visual style of characters, environments, and other elements within the game. Together, mood analysis and concept art play a vital role in shaping the dark and captivating world of "Vampire Killer," ensuring consistency in its aesthetic and enhancing player engagement with its eerie atmosphere and thrilling gameplay.
 
+![](https://static.wikia.nocookie.net/castlevania/images/2/29/Chronicles_-_Simon_Belmont_-_01.jpg/revision/latest?cb=20150128205310)
+
 ***
 
 ###  Covers
