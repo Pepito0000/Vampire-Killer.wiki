@@ -19,7 +19,7 @@ As soon as Dracula returned to existence, his imposing demonic castle rose from 
         * controller objects
 * **Controls**
 
-        |Basic controls| |
+|Basic controls| |
 |----------------|---------------|
 | Move right |  Right arrow → |
 | Move left |  Left arrow ← |
