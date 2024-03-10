@@ -26,6 +26,7 @@ Although we successfully located an instruction manual for the game, it's regret
 
 ***
 ## Sprites
+You can access the sprites by clicking [here](https://github.com/Pepito0000/Vampire-Killer/tree/main/sprites).
 
 ***
 ## Level art
