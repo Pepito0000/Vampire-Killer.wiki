@@ -51,5 +51,6 @@ In level 2, the gameplay mirrors that of level 1, with lampposts scattered acros
 
 ### Level 3
 
-Ultimately, in level 3, where the aesthetic and background closely resemble, if not identical to those of level 1, you must navigate through all the obstacles and adversaries within the area to discover the key. This key will subsequently be employed to unlock the chamber of the Phantom Vampire Bat boss.
+Ultimately, in level 3, where the aesthetic and background closely resemble, if not identical to, those of level 1, you must navigate through all the obstacles and adversaries within the area to discover the key. This key will subsequently be employed to unlock the chamber of the Phantom Vampire Bat boss.
+
 ![image](https://github.com/Pepito0000/Vampire-Killer/assets/160219384/08cbe243-8f96-44e9-ba90-ca9fe3b1a4e4)
