@@ -1,5 +1,14 @@
 # Page content
-* **Narrative structure**:
+* Narrative structure
+* Analysis of each level
+* Gameplay
+     * Player
+     * Objects
+* Controls
+
+***
+
+# Narrative structure
 
 In the gloomy setting of Transylvania, an Eastern European region steeped in the legends of the formidable Dracula, Christopher Belmont, a renowned vampire hunter, vanquished Count Dracula a century ago with his formidable whip known as the Vampire Killer. For a time, peace prevailed in Transylvania until malevolent individuals conspired to resurrect Count Dracula. Following the ritual that occurred every century, as the power of Christ waned, these individuals gathered in a monastery on the outskirts to perform a black mass that would bring the feared vampire back to life.
 
@@ -7,8 +16,9 @@ As soon as Dracula returned to existence, his imposing demonic castle rose from 
 
 ![](https://www.otakufreaks.com/wp-content/uploads/2019/03/box-art-akumajou-dracula-portada-msx-japon.jpg)
 
+***
 
-* **Analysis of each level**: 
+# Analysis of each level
  "Vampire Killer" stands as a distinctive video game title released for MSX in 1986, also known as "Akumajō Dracula" in Japan, marking the beginning of the renowned Castlevania series.
 
 * **Level 1:**
@@ -71,14 +81,13 @@ As soon as Dracula returned to existence, his imposing demonic castle rose from 
   The distinctive and atmospheric melody characteristic of the Castlevania series plays a crucial role in enriching the gaming experience.
   Progressive difficulty and intricate level design stand out as key elements, contributing to the depth and challenge of the game.
 
+***
 
-
-
-* Gameplay:
+# Gameplay:
 
 The gameplay of "Vampire Killer" for MSX in 1986 revolves around the experience of exploring the castle, defeating enemies and bosses, collecting items, and progressing through levels.
 
-     * Player:
+       * Player:
        Attack: Using the whip and secondary weapons to defeat enemies.
        Jump: To overcome obstacles and avoid enemy attacks.
        Select Secondary Weapons: Switching between different weapons based on the situation.
