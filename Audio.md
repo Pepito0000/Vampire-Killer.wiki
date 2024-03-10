@@ -41,8 +41,6 @@ The websites used for converting the sounds to WAV and OGG formats are as follow
 | [Next stage](https://github.com/Pepito0000/Vampire-Killer/blob/6f6bd56f19a061f5738751c8971821b5e52cb481/Audio%20Vampire%20Killer/Level%201%20Vampire%20Killer/Sound%20effects/Next%20stage%20Effect.wav.wav) | <img src="https://github.com/Balar05/Vampire_Killer/assets/160219521/3afc8bf5-0094-4901-a75c-4261efe74116" width=30% height=30%> | When the player attacks with the whip and misses, the sound is triggered. |
 | [Pause F1](https://github.com/Pepito0000/Vampire-Killer/blob/6f6bd56f19a061f5738751c8971821b5e52cb481/Audio%20Vampire%20Killer/Level%201%20Vampire%20Killer/Sound%20effects/Pause%20Effect.wav.wav) | <img src="https://github.com/Balar05/Vampire_Killer/assets/160219521/032f7a16-9414-4ec8-818e-81e14de6ae71" width=50% height=50%> | When the player takes damage, the sound is triggered. |
 | [Whip](https://github.com/Pepito0000/Vampire-Killer/blob/6f6bd56f19a061f5738751c8971821b5e52cb481/Audio%20Vampire%20Killer/Level%201%20Vampire%20Killer/Sound%20effects/Whip%20Effect.wav.wav) | <img src="https://github.com/Balar05/Vampire_Killer/assets/160219521/4b5d4cd0-ab28-431a-b533-0bd8843a40ec" width=50% height=50%> | It activates when the player enters the castle. |
-| [Next Stage](https://github.com/Balar05/Vampire_Killer/blob/main/Audio/Sound%20Effects/Next%20stage-Sound%20Effect.wav) | <img src="https://github.com/Balar05/Vampire_Killer/assets/160219521/91b816df-0149-4af9-bb23-4922c701c199" width=50% height=50%> | It activates when the player opens the door to proceed to the next stage. |
-
 
 
 ***
