@@ -31,3 +31,18 @@ Although we successfully located an instruction manual for the game, it's regret
 ## Level art
 The pixel art in "Vampire Killer" masterfully blends detailed craftsmanship with nostalgic charm, typical of classic 1980s video games. Each pixel is meticulously placed to create intricate character sprites, atmospheric environments, and menacing enemies. Despite hardware limitations, the use of limited color palettes and carefully designed sprites allows for clear visuals. This pixel art effectively conveys the game's dark and gothic atmosphere, with haunting backgrounds, sinister enemies, and atmospheric lighting enhancing the mood and immersion. The level art complements this aesthetic with its gothic and atmospheric design, drawing inspiration from classic horror themes and vampire mythology. Meticulously crafted environments, dimly lit corridors, and menacing creatures immerse players in the sinister atmosphere of Dracula's castle. Overall, the pixel art and level design in "Vampire Killer" contribute to its immersive and atmospheric gameplay experience, capturing the essence of gothic horror.
 
+### Level 0 (outdoor)
+
+![image](https://github.com/Pepito0000/Vampire-Killer/assets/160219384/e5685df1-90e3-44bf-a1d5-9faeb1d8842e)
+
+### Level 1 (indoor)
+
+![image](https://github.com/Pepito0000/Vampire-Killer/assets/160219384/fa9a548d-4944-4466-823d-4ffb1e8404d7)
+
+### Level 2
+
+![image](https://github.com/Pepito0000/Vampire-Killer/assets/160219384/f9a776fe-ad49-40f0-880d-0aed5882e93c)
+
+### Level 3
+
+![image](https://github.com/Pepito0000/Vampire-Killer/assets/160219384/08cbe243-8f96-44e9-ba90-ca9fe3b1a4e4)
