@@ -11,3 +11,4 @@
 
 ***
 ## Links
+https://downloads.khinsider.com/game-soundtracks/album/vampire-killer-msx2
