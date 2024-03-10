@@ -72,4 +72,4 @@ The final section of the HUD indicates the current score accumulated by the play
 ***
 
 ### Sprite sheet
-You can access the UI sprites by clicking [here](You can access the UI sprites by clicking here.).
+You can access the UI sprites by clicking [here](https://github.com/Pepito0000/Vampire-Killer/tree/main/sprites/UI).
