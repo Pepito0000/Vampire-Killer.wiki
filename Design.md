@@ -103,7 +103,7 @@ Boss: Count Dracula (Final Form). The ultimate confrontation with the lord of va
 
 ***
 
-# Gameplay:
+# Gameplay
 
 The gameplay of "Vampire Killer" for MSX in 1986 revolves around the experience of exploring the castle, defeating enemies and bosses, collecting items, and progressing through levels.
 
