@@ -34,10 +34,12 @@ The pixel art in "Vampire Killer" masterfully blends detailed craftsmanship with
 
 ### Level 0 (outdoor)
 
+The game begins in the castle courtyard at night, with a forest of tall trees in the background. A path is adorned with decorative statues, illuminated by flames.
 ![image](https://github.com/Pepito0000/Vampire-Killer/assets/160219384/e5685df1-90e3-44bf-a1d5-9faeb1d8842e)
 
 ### Level 1 (indoor)
 
+Upon entering the castle at level 1, the protagonist is tasked with locating keys on both the first and second floors to unlock the subsequent door and progress to the next stage. Simultaneously, they must engage in battles against leopards, zombies, and bots, while also acquiring items to enhance their strength and prepare for the ultimate boss encounter.
 ![image](https://github.com/Pepito0000/Vampire-Killer/assets/160219384/fa9a548d-4944-4466-823d-4ffb1e8404d7)
 
 ### Level 2
