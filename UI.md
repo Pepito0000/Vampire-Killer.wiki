@@ -38,7 +38,7 @@ Automatically after hitting the space, you start the game in this scene:
 
 If you die, this screen appears where "game over" appears in large. After this screen, the game restarts.
 
-![image](https://github.com/Pepito0000/Vampire-Killer/assets/160219384/75578004-a5de-4ead-b5a8-420434670d8d)
+![image](https://github.com/Pepito0000/Vampire-Killer/assets/160219384/b1eb9f04-49ed-468a-b640-a69999520d94)
 
 ***
 
