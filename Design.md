@@ -24,9 +24,9 @@ As soon as Dracula returned to existence, his imposing demonic castle rose from 
 * **Level 1:**
 
 Difficulty: Moderate. Serves as an introduction with basic enemies.
-Items/Power-ups: Improved whips, boomerang crosses.
-Enemies: Bats, zombies.
-Boss: Large Bat. Basic flight patterns and attacks.
+*Items/Power-ups:* Improved whips, boomerang crosses.
+*Enemies:* Bats, zombies.
+*Boss:* Large Bat. Basic flight patterns and attacks.
 
 * **Level 2:**
 
