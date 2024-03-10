@@ -1,75 +1,75 @@
 # Page content
 * **Narrative structure**:
 
-* In the gloomy setting of Transylvania, an Eastern European region steeped in the legends of the formidable Dracula, Christopher Belmont, a renowned vampire hunter, vanquished Count Dracula a century ago with his formidable whip known as the Vampire Killer. For a time, peace prevailed in Transylvania until malevolent individuals conspired to resurrect Count Dracula. Following the ritual that occurred every century, as the power of Christ waned, these individuals gathered in a monastery on the outskirts to perform a black mass that would bring the feared vampire back to life.
+In the gloomy setting of Transylvania, an Eastern European region steeped in the legends of the formidable Dracula, Christopher Belmont, a renowned vampire hunter, vanquished Count Dracula a century ago with his formidable whip known as the Vampire Killer. For a time, peace prevailed in Transylvania until malevolent individuals conspired to resurrect Count Dracula. Following the ritual that occurred every century, as the power of Christ waned, these individuals gathered in a monastery on the outskirts to perform a black mass that would bring the feared vampire back to life.
 
-* As soon as Dracula returned to existence, his imposing demonic castle rose from the ground, along with his legions of loyal minions. However, all hope was not lost, as Simon Belmont, descendant of the legendary Christopher Belmont and rightful owner of the Vampire Killer, realized it was his duty to restore peace to Transylvania. Faced with the unavoidable task of defeating Dracula once again, Simon confronted the forces of evil. Rumors circulated that each resurrection of the count strengthened his powers, but armed with his whip, Simon ventured alone to the heart of the castle in pursuit of redemption for the cursed land.
+As soon as Dracula returned to existence, his imposing demonic castle rose from the ground, along with his legions of loyal minions. However, all hope was not lost, as Simon Belmont, descendant of the legendary Christopher Belmont and rightful owner of the Vampire Killer, realized it was his duty to restore peace to Transylvania. Faced with the unavoidable task of defeating Dracula once again, Simon confronted the forces of evil. Rumors circulated that each resurrection of the count strengthened his powers, but armed with his whip, Simon ventured alone to the heart of the castle in pursuit of redemption for the cursed land.
 
 ![](https://www.otakufreaks.com/wp-content/uploads/2019/03/box-art-akumajou-dracula-portada-msx-japon.jpg)
 
 
 * **Analysis of each level**: 
-* "Vampire Killer" stands as a distinctive video game title released for MSX in 1986, also known as "Akumajō Dracula" in Japan, marking the beginning of the renowned Castlevania series.
+ "Vampire Killer" stands as a distinctive video game title released for MSX in 1986, also known as "Akumajō Dracula" in Japan, marking the beginning of the renowned Castlevania series.
 
-* **Level 1:**
+ **Level 1:**
 
-* **Difficulty:** At a moderate level, this segment serves as an initiation to the game, introducing basic enemies.
+ **Difficulty:** At a moderate level, this segment serves as an initiation to the game, introducing basic enemies.
 
-* **Items/Power-ups:** Improved whips and boomerang crosses are presented to strengthen the player.
+ **Items/Power-ups:** Improved whips and boomerang crosses are presented to strengthen the player.
 
-* **Enemies:** Bats and zombies are encountered in this initial level.
+ **Enemies:** Bats and zombies are encountered in this initial level.
 
-* **Boss:** The Great Bat leads this level, showcasing basic flight patterns and attacks.
+ **Boss:** The Great Bat leads this level, showcasing basic flight patterns and attacks.
 
-* **Level 2:**
+ **Level 2:**
 
-* **Difficulty:** Complexity rises to moderate to high, with more intricate design and an increased number of enemies.
+ **Difficulty:** Complexity rises to moderate to high, with more intricate design and an increased number of enemies.
 
-* **Items/Power-ups:** Elements like holy water and hearts for secondary weapons are introduced.
+ **Items/Power-ups:** Elements like holy water and hearts for secondary weapons are introduced.
 
-* **Enemies:** Werewolves and skeleton bone throwers intensify the threat.
+ **Enemies:** Werewolves and skeleton bone throwers intensify the threat.
 
-* **Boss:** Frankenstein takes on the role of the boss, with enhanced resilience and more advanced combat skills.
+ **Boss:** Frankenstein takes on the role of the boss, with enhanced resilience and more advanced combat skills.
 
-* **Level 3:**
+ **Level 3:**
 
-* **Difficulty:** Reaches a high level, featuring more complicated platform sections and deadlier enemies.
+ **Difficulty:** Reaches a high level, featuring more complicated platform sections and deadlier enemies.
 
-* **Items/Power-ups:** The addition of a stopwatch and whip upgrades provides strategic tools.
+ **Items/Power-ups:** The addition of a stopwatch and whip upgrades provides strategic tools.
 
-* **Enemies:** Deadly bats and sea creatures add challenges to this level.
+ **Enemies:** Deadly bats and sea creatures add challenges to this level.
 
-* **Boss:** Medusa leads this level, merging platform elements with projectile attacks.
+ **Boss:** Medusa leads this level, merging platform elements with projectile attacks.
 
 * **Level 4:**
 
-* **Difficulty:** Reaches a high level, offering challenging platforms and even deadlier enemies.
+ **Difficulty:** Reaches a high level, offering challenging platforms and even deadlier enemies.
 
-* **Items/Power-ups:** Olives for health recovery and crosses are introduced.
+ **Items/Power-ups:** Olives for health recovery and crosses are introduced.
 
-* **Enemies:** Witches and ghosts intensify the threat.
+ **Enemies:** Witches and ghosts intensify the threat.
 
-* **Boss:** The Mummy, a formidable adversary, presents a more challenging battle than previous encounters.
+ **Boss:** The Mummy, a formidable adversary, presents a more challenging battle than previous encounters.
 
-* **Level 5:**
+ **Level 5:**
 
-* **Difficulty:** Raises intensity to very high levels, introducing complicated platform sections and formidable enemies.
+ **Difficulty:** Raises intensity to very high levels, introducing complicated platform sections and formidable enemies.
 
-* **Items/Power-ups:** Stopwatch and whip upgrades offer vital tools.
+ **Items/Power-ups:** Stopwatch and whip upgrades offer vital tools.
 
-* **Enemies:** Flying skeletons and advanced sea creatures add complexity to the challenge.
+ **Enemies:** Flying skeletons and advanced sea creatures add complexity to the challenge.
 
-* **Boss:** Dracula emerges as the final adversary, starring in an epic showdown in the heart of the castle.
+ **Boss:** Dracula emerges as the final adversary, starring in an epic showdown in the heart of the castle.
 
 * **Collision Design:**
 
-* Essential precision in collisions for effective jumping and attacking.
-* Skill and precision are imperative to overcome obstacles and defeat enemies in this demanding environment.
+ Essential precision in collisions for effective jumping and attacking.
+ Skill and precision are imperative to overcome obstacles and defeat enemies in this demanding environment.
 
 * **Additional Aspects:**
 
-* * The distinctive and atmospheric melody characteristic of the Castlevania series plays a crucial role in enriching the gaming experience.
-* * Progressive difficulty and intricate level design stand out as key elements, contributing to the depth and challenge of the game.
+ * The distinctive and atmospheric melody characteristic of the Castlevania series plays a crucial role in enriching the gaming experience.
+ * Progressive difficulty and intricate level design stand out as key elements, contributing to the depth and challenge of the game.
 
 
 
