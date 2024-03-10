@@ -64,6 +64,8 @@ As we can see in the following image, there are several objects displayed within
 
 ![image](https://github.com/Pepito0000/Vampire-Killer/assets/160219384/7182856f-98ba-41c1-9181-079febe151c0)
 
+The final section of the HUD indicates the current score accumulated by the player. Following this, we find the stage indicator, detailing the specific level or area the player is currently navigating. Subsequently, the hearts collected throughout the game are displayed. Finally, on the right-hand side of the HUD, we find the remaining lives of the player:
+
 ![image](https://github.com/Pepito0000/Vampire-Killer/assets/160219384/e2e68e75-8c4c-48e4-9a43-75de5da7e477)
 
 
