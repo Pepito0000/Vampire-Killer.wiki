@@ -11,7 +11,7 @@ As soon as Dracula returned to existence, his imposing demonic castle rose from 
 * **Analysis of each level**: 
  "Vampire Killer" stands as a distinctive video game title released for MSX in 1986, also known as "Akumajō Dracula" in Japan, marking the beginning of the renowned Castlevania series.
 
- **Level 1:**
+* **Level 1:**
 
  **Difficulty:** At a moderate level, this segment serves as an initiation to the game, introducing basic enemies.
 
@@ -21,7 +21,7 @@ As soon as Dracula returned to existence, his imposing demonic castle rose from 
 
  **Boss:** The Great Bat leads this level, showcasing basic flight patterns and attacks.
 
- **Level 2:**
+* **Level 2:**
 
  **Difficulty:** Complexity rises to moderate to high, with more intricate design and an increased number of enemies.
 
@@ -31,7 +31,7 @@ As soon as Dracula returned to existence, his imposing demonic castle rose from 
 
  **Boss:** Frankenstein takes on the role of the boss, with enhanced resilience and more advanced combat skills.
 
- **Level 3:**
+* **Level 3:**
 
  **Difficulty:** Reaches a high level, featuring more complicated platform sections and deadlier enemies.
 
@@ -68,13 +68,14 @@ As soon as Dracula returned to existence, his imposing demonic castle rose from 
 
 * **Additional Aspects:**
 
- * The distinctive and atmospheric melody characteristic of the Castlevania series plays a crucial role in enriching the gaming experience.
- * Progressive difficulty and intricate level design stand out as key elements, contributing to the depth and challenge of the game.
+  The distinctive and atmospheric melody characteristic of the Castlevania series plays a crucial role in enriching the gaming experience.
+  Progressive difficulty and intricate level design stand out as key elements, contributing to the depth and challenge of the game.
 
 
 
 
-* Gameplay
+* Gameplay:
+
 The gameplay of "Vampire Killer" for MSX in 1986 revolves around the experience of exploring the castle, defeating enemies and bosses, collecting items, and progressing through levels.
 
      * Player
