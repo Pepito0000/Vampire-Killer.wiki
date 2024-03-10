@@ -30,7 +30,7 @@ As soon as Dracula returned to existence, his imposing demonic castle rose from 
 | Go downstairs (lateral) | Left/right + down arrow |
 
 
-|Specific controls| 
+|Specific controls| |
 |----------------|---------------|
 | Pause | F1 |
 | Map indicator (Item Map required) | F2 |
