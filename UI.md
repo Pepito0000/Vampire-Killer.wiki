@@ -52,9 +52,17 @@ When you manage to beat the game, at the end a screen appears with a small text 
 ***
 ### HUD analysis
 
+This section of the HUD pertains to life, both of the player and the enemies. As indicated in the HUD, the flesh-colored bar above represents the player's life, while the red bar below represents that of the enemy:
+
 ![image](https://github.com/Pepito0000/Vampire-Killer/assets/160219384/8010fe24-8cb3-4a82-b347-c8316ac2e17b)
 
+This section of the HUD likely pertains to collected items, which are displayed in designated slots according to their type. These slots would provide players with a visual representation of the items they have collected throughout their journey, allowing for easy access and management during gameplay.
+
 ![image](https://github.com/Pepito0000/Vampire-Killer/assets/160219384/94256a9e-85d7-415d-9d4d-a451d2c7e5e4)
+
+As we can see in the following image, there are several objects displayed within the designated slots of the HUD:
+
+![image](https://github.com/Pepito0000/Vampire-Killer/assets/160219384/7182856f-98ba-41c1-9181-079febe151c0)
 
 ![image](https://github.com/Pepito0000/Vampire-Killer/assets/160219384/e2e68e75-8c4c-48e4-9a43-75de5da7e477)
 
