@@ -24,7 +24,7 @@ Upon initiating the game, the player is greeted by the initial screen, showcasin
 
 ## Main menu
 
-Following the screen featuring the model name of the gaming platform hosting the video game, the main menu surfaces. Here, prominently displayed are the title of the video game, the name of the developing company, and a brief text inviting users to commence gameplay by clicking on the designated area.
+Following the screen where the name of the company that develops it appears, the main menu appears. Here, prominently displayed are the title of the video game, the name of the developing company, and a brief text inviting users to commence gameplay by clicking on the designated area.
 
 ![image](https://github.com/Pepito0000/Vampire-Killer/assets/160219384/353b88bf-f907-4e84-a1d3-0a6f24605331)
 
