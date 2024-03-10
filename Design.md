@@ -96,9 +96,20 @@ The gameplay of "Vampire Killer" for MSX in 1986 revolves around the experience 
           Bosses: More powerful enemies that mark the end of each level.
 
         * room objects:
+          Doors: Allow entry and exit from rooms.
+          Stairs: Can connect different levels or sections of the castle.
+          Moving Platforms: Level elements that can move, adding platforming challenges.
           
-        * scoring/health objects
-        * controller objects
+        * scoring/health objects:
+          Treasures: Provide points and, in some cases, may contain additional items.
+          Fuel Items: Enhance the player's secondary weapons.
+          Relics: Collectible objects that may have special effects or contribute to the story.
+
+        * controller objects:
+          Joystick/Keyboard: Used to control the movements and actions of Simon Belmont.
+          Action Buttons: To attack, jump, and use secondary weapons.
+          Inventory Menus: To manage and select weapons and items.
+
 
 * **Controls**
 
