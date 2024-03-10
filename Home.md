@@ -9,13 +9,19 @@
 
 ## Team members:
 Diego del Águila Flores:
-* (rol)
+* Code, art, audio
 * Hask05
 
 Ana Alcaraz Martínez: 
-* (rol)
+* Code, game design
 * Pepito0000
-(team foto)
+
+***
+
+## Team photo
+
+![image](https://github.com/Pepito0000/Vampire-Killer/assets/160219384/692e6e31-5a40-4f8e-812d-bf5a09f92dc8)
+
 ***
 
 ## Index:
