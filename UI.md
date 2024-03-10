@@ -10,8 +10,13 @@
 ***
 
 # Game workflow
+
+"Game workflow" refers to the sequence of actions and experiences players undergo while interacting with a video game. This concept encompasses all stages and activities players engage in from the beginning to the end of the game, including menu navigation, user interface interaction, level or mission progression, challenge resolution, resource management, among other aspects.
+
+We would examine how players navigate through menus, such as the title screen, main menu, and pause menu, to access various features and settings. We would also analyze the heads-up display (HUD) to understand how critical information such as health, lives, and inventory is presented to players during gameplay.
+
 ## Intro
-When the player enters the game, the first screen they can see is the logo of MSX, the model of the machine in which the game is being played:
+Upon initiating the game, the player is greeted by the initial screen, showcasing the name of the gaming platform in use, in this instance, the MSX. Subsequently, prominently displayed on the screen is the name of the company responsible for the game's development, in our case, Konami.
 
 ![image](https://github.com/Pepito0000/Vampire-Killer/assets/160219384/a67e4731-9fdb-4b44-924b-506f645a065b)
 
@@ -19,7 +24,7 @@ When the player enters the game, the first screen they can see is the logo of MS
 
 ## Main menu
 
-After the screen where the name of the model of the machine on which the video game is being played appears, the main menu appears. Where we can see that the name of the video game appears mainly, the name of the company that develops it and a small text that invites you to click on the space to play.
+Following the screen featuring the model name of the gaming platform hosting the video game, the main menu surfaces. Here, prominently displayed are the title of the video game, the name of the developing company, and a brief text inviting users to commence gameplay by clicking on the designated area.
 
 ![image](https://github.com/Pepito0000/Vampire-Killer/assets/160219384/353b88bf-f907-4e84-a1d3-0a6f24605331)
 
