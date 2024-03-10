@@ -1,5 +1,5 @@
 # Page content
-* Narrative structure:
+* **Narrative structure**:
 
 In the gloomy setting of Transylvania, an Eastern European region steeped in the legends of the formidable Dracula, Christopher Belmont, a renowned vampire hunter, vanquished Count Dracula a century ago with his formidable whip known as the Vampire Killer. For a time, peace prevailed in Transylvania until malevolent individuals conspired to resurrect Count Dracula. Following the ritual that occurred every century, as the power of Christ waned, these individuals gathered in a monastery on the outskirts to perform a black mass that would bring the feared vampire back to life.
 
@@ -8,7 +8,7 @@ As soon as Dracula returned to existence, his imposing demonic castle rose from 
 ![](https://www.otakufreaks.com/wp-content/uploads/2019/03/box-art-akumajou-dracula-portada-msx-japon.jpg)
 
 
-* Analysis of each level 
+* **Analysis of each level**: 
 * Gameplay
      * Player
      * Objects
@@ -17,6 +17,6 @@ As soon as Dracula returned to existence, his imposing demonic castle rose from 
         * room objects
         * scoring/health objects
         * controller objects
-* Controls
+* **Controls**
         
     
