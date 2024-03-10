@@ -51,4 +51,5 @@ In level 2, the gameplay mirrors that of level 1, with lampposts scattered acros
 
 ### Level 3
 
+
 ![image](https://github.com/Pepito0000/Vampire-Killer/assets/160219384/08cbe243-8f96-44e9-ba90-ca9fe3b1a4e4)
