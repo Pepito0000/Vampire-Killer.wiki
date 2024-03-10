@@ -71,8 +71,6 @@ Some very similar games and from the same franchise as Vampire Killers are those
 
 * Storage: Games for the platform were typically distributed on cassette tapes or cartridges. Given the limitations of storage media at the time, the game would have had to fit within the constraints of the available storage capacity, likely resulting in compressed audio and limited save functionality.
 
-* Input: The platform supported various input devices, including keyboards and joysticks. The game would have been playable using these input methods, allowing players to control the protagonist's movements and actions as they navigated through the game world.
-
 * Color: The platform supported a maximum of 256 colors on-screen out of a palette of 512 colors. However, due to memory and performance limitations, the game likely used a more restricted color palette for its graphics, possibly with fewer simultaneous colors displayed at once.
 
 * Power: The platform was powered by an 8-bit Zilog Z80 CPU running at speeds around 3.58 MHz. While not as powerful as contemporary gaming systems, it provided sufficient processing power for games of its time.
