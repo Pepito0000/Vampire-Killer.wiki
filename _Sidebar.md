@@ -9,3 +9,5 @@
 5.[Audio](https://github.com/Pepito0000/Vampire-Killer/wiki/Audio)
 
 6.[Art](https://github.com/Pepito0000/Vampire-Killer/wiki/Art)
+
+7.[References](https://github.com/Pepito0000/Vampire-Killer/wiki/References)
